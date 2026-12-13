@@ -8,7 +8,7 @@ An end-to-end data exploration, preprocessing, and trend visualization project c
 - **Timeline Coverage:** 1960 – 2023
 - **Primary Objective:** Analyze large-scale data health, identify historical progression trends, and present insights through clear data visualization.
 
-## Key Features Implemented 
+## Key Features Implemented  
 
 ### 1. Automated Data Ingestion
 - Leveraged `pandas.read_csv()` to pull clean, verified tabular data directly from a public repository via remote URL, bypassing local file management overhead.
